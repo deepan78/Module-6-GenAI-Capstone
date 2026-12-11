@@ -1,0 +1,7 @@
+
+.env
+memory.json
+__pycache__/
+*.py[cod]
+codomax/
+venv/
